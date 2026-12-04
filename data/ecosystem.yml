@@ -470,3 +470,12 @@ ecosystem:
             url_label: "View on GitHub"
     - name: "Zeta Global"
       logo: "zeta-global-logo.png"
+    - name: "Precisely"
+      logo: "precisely_purple_logo.svg"
+      details:
+        description: "Precisely platform can import semantic models written in the Apache Ossie (Incubating) format as Semantic Model assets. The datasets, fields, relationships and metrics that define the business meaning of the data then sit in the catalog next to the governed data they describe."
+        features:
+          - title: "Building AI-ready semantic foundations for enterprise analytics"
+            description: "A Precisely webinar on how a governed semantic model keeps AI agents consistent. Using a telco churn example, an AI copilot drafts a semantic model from certified definitions, relationships and business terms. The model is tested with live queries against Snowflake, certified by a data steward, and then exported and imported into Snowflake Cortex without being rebuilt."
+            url: "https://www.precisely.com/resource-center/webinar/ai-ready-semantic-foundations-enterprise-analytics/"
+            url_label: "Watch the webinar"
