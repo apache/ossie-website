@@ -306,6 +306,8 @@ ecosystem:
       logo: "qlik-logo.png"
     - name: "RelationalAI"
       logo: "relationalai-logo.png"
+    - name: "Rill"
+      logo: "rill-logo.svg"
     - name: "SAAL"
       logo: "saal-logo.png"
     - name: "Saiku"
