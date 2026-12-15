@@ -52,8 +52,8 @@ theme:
   custom_dir: overrides
   logo: assets/images/ossie-logos/Ossie_DarkBlue.svg
   favicon: assets/images/ossie-logos/logo-mark.svg
-  font:
-    text: Inter
+  # Disable external Google Fonts loading to comply with ASF Website Privacy Policy and CSP.
+  font: false
   palette:
     scheme: default
     primary: custom
