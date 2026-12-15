@@ -436,6 +436,10 @@ ecosystem:
             description: "Context Studio brings together context from data products, query history, and code repositories. It makes governed context available to AI agents through the Model Context Protocol (MCP). Context Studio is in private preview."
             url: "https://docs.starburst.io/starburst-galaxy/context-studio/index.html"
             url_label: "Documentation"
+          - title: "Starburst Context Studio ↔ Apache Ossie converter"
+            description: "Convert semantic models offline between Apache Ossie and Context Studio YAML. The converter maps physical dataset references, columns, joins, dimensions, and table-bound metrics in both directions and preserves Context Studio-specific metadata for re-export."
+            url: "https://github.com/apache/ossie-converters/tree/main/starburst"
+            url_label: "View on GitHub"
     - name: "Strategy"
       logo: "strategy-logo.png"
       details:
