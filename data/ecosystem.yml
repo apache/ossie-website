@@ -384,6 +384,15 @@ ecosystem:
       logo: "servicenow-logo.png"
     - name: "Sigma"
       logo: "sigma-logo.png"
+    - name: "Simba"
+      logo: "simba-logo.png"
+      details:
+        description: "Simba Intelligence from insightsoftware supports Apache Ossie (Incubating). It imports Ossie semantic models as data sources and exports data sources back to Ossie, so datasets, fields, relationships and metrics can be reused across analytics and AI tools."
+        features:
+          - title: "Import and Export Ossie Semantic Models"
+            description: "Create a data source from an Ossie YAML or JSON file, or export a data source as an Ossie YAML file. Tables, columns and joins are taken from the file as written; calculated fields and metrics are translated and flagged for review."
+            url: "https://www.insightsoftware.com/simba/solutions/agentic-intelligence/"
+            url_label: "Learn more"
     - name: "Snowflake"
       logo: "snowflake-logo.png"
       details:
