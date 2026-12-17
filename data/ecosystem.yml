@@ -74,7 +74,7 @@ ecosystem:
     - name: "Coginiti"
       logo: "cogniti-logo.png"
       details:
-        description: "Coginiti is a collaborative data operations platform with a built-in semantic layer. It imports Apache Ossie (Incubating) semantic models as Coginiti entities and exports Coginiti semantic layers as Ossie documents, so governed dimensions, measures and relationships can be reused in other Ossie-compatible tools."
+        description: "Coginiti is a semantic intelligence platform enabling organizations to define, govern, and operationalize business meaning across every data platform. It imports Apache Ossie (Incubating) semantic models as Coginiti entities and exports Coginiti semantic layers as Ossie documents, so governed dimensions, measures and relationships can be reused in other Ossie-compatible tools."
         features:
           - title: "Import and export Ossie models"
             description: "Import an Ossie YAML document into a project, or export a semantic layer as one, from the catalog. The import shows a preview of the resulting files and any conversion messages before it writes anything."
