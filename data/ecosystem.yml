@@ -332,6 +332,13 @@ ecosystem:
       logo: "puppygraph-logo.png"
     - name: "Qlik"
       logo: "qlik-logo.png"
+      details:
+        description: "Qlik Cloud supports importing Apache Ossie YAML files into data product semantic models, helping you reuse semantic definitions across platforms."
+        features:
+          - title: "Import from Ossie"
+            description: "Import a YAML file into an existing data product to create or update its semantic model with tables, measures, dimensions and relationships."
+            url: "https://help.qlik.com/en-US/cloud-services/csh/client/semantic-model-import-ossie"
+            url_label: "Documentation"
     - name: "RelationalAI"
       logo: "relationalai-logo.png"
     - name: "Rill"
