@@ -313,6 +313,15 @@ ecosystem:
       logo: "omni-logo.png"
     - name: "Oracle"
       logo: "oracle-logo.png"
+    - name: "Pethost"
+      logo: "pethost-logo.svg"
+      details:
+        description: "Pethost publishes an Apache Ossie (incubating) semantic model for HTTP traffic from its hosting platform."
+        features:
+          - title: "HTTP requests and server errors"
+            description: "Calculate the share of requests that returned a 5xx response from hourly totals. Try the model in DuckDB with sample data or an export from the Pethost CLI."
+            url: "https://pethost.dev/docs/ossie/"
+            url_label: "Pethost model and examples"
     - name: "Preset"
       logo: "preset-logo.png"
     - name: "Produktiv"
