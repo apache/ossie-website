@@ -246,6 +246,19 @@ ecosystem:
       logo: "informatica-logo.png"
     - name: "Instacart"
       logo: "instacart-logo.png"
+    - name: "Intelligible"
+      logo: "intelligible-logo.png"
+      details:
+        description: "Intelligible builds ELBI, an open-source tool that lets AI agents save and reuse executable analyses. ELBI can use semantic models as inputs and track which metric definitions a result was computed with."
+        features:
+          - title: "Metric interchange"
+            description: "ELBI imports simple metrics from Open Semantic Interchange 0.1.1 documents and exports its metric sets in that format."
+            url: "https://github.com/Intelligible/elbi/blob/v0.3.0/docs/metrics.md#interchange-with-osi"
+            url_label: "Released documentation"
+          - title: "Replay a saved metric query"
+            description: "A development example uses an Apache Ossie (incubating) draft model to show how ELBI reuses a revenue result across agent sessions and refreshes it after the data or definition changes."
+            url: "https://github.com/Intelligible/elbi/pull/288"
+            url_label: "Example and source"
     - name: "Iqea Technologies Inc."
       logo: "iqea-logo.svg"
       details:
